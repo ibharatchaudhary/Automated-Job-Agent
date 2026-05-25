@@ -1,0 +1,167 @@
+[
+  {
+    "id": "1",
+    "title": "Frontend Developer (React)",
+    "company_name": "PixelCraft Studio",
+    "location": "Mumbai, India",
+    "experience_level": "Junior",
+    "skills": ["JavaScript", "React", "HTML5", "CSS3", "Tailwind CSS", "Redux"],
+    "description": "We are looking for a passionate Junior Frontend Developer with strong React skills to join our design-driven engineering team. You will build user-facing web applications, collaborate with UI/UX designers, and write clean, performant, and reusable React components. Experience with Tailwind CSS and responsive design is highly preferred.",
+    "salary_range": "₹6,00,000 - ₹9,00,000 / year",
+    "share_link": "https://careers.pixelcraft.io/jobs/1"
+  },
+  {
+    "id": "2",
+    "title": "Backend Engineer (Node.js & Express)",
+    "company_name": "DataFlow Systems",
+    "location": "Bangalore, India",
+    "experience_level": "Mid",
+    "skills": ["Node.js", "Express", "MongoDB", "REST APIs", "SQL", "Redis"],
+    "description": "Join our core engineering team to build scalable microservices and APIs. As a Mid-level Backend Engineer, you will design databases, optimize server performance, and maintain APIs that serve millions of daily requests. Strong experience with Node.js, Express, and database modeling (both SQL and NoSQL) is required.",
+    "salary_range": "₹12,00,000 - ₹18,00,000 / year",
+    "share_link": "https://careers.dataflow.com/jobs/2"
+  },
+  {
+    "id": "3",
+    "title": "Full Stack Developer",
+    "company_name": "LaunchPad Tech",
+    "location": "Remote (India)",
+    "experience_level": "Mid",
+    "skills": ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "AWS"],
+    "description": "LaunchPad is looking for a versatile Full Stack Developer to build and launch greenfield projects. You will work across the entire stack, from crafting beautiful React frontends to building Express backends, database configuration, and deployment on AWS. Experience with Docker or serverless architecture is a big plus.",
+    "salary_range": "₹14,00,000 - ₹20,00,000 / year",
+    "share_link": "https://careers.launchpad.tech/jobs/3"
+  },
+  {
+    "id": "4",
+    "title": "Senior Python Developer",
+    "company_name": "Alchemists AI",
+    "location": "Hyderabad, India",
+    "experience_level": "Senior",
+    "skills": ["Python", "Django", "FastAPI", "PostgreSQL", "Docker", "AWS"],
+    "description": "Alchemists AI is hiring a Senior Python Developer to lead the architecture and deployment of our high-throughput AI services. You will design web backend systems using FastAPI and Django, optimize database queries in PostgreSQL, and manage Docker container deployments on AWS. Mentorship of junior devs is expected.",
+    "salary_range": "₹22,00,000 - ₹30,00,000 / year",
+    "share_link": "https://careers.alchemists.ai/jobs/4"
+  },
+  {
+    "id": "5",
+    "title": "Data Scientist",
+    "company_name": "InsightIQ",
+    "location": "Pune, India",
+    "experience_level": "Mid",
+    "skills": ["Python", "Pandas", "Scikit-Learn", "SQL", "Tableau", "Machine Learning"],
+    "description": "InsightIQ helps companies make data-driven decisions. We are looking for a Data Scientist to build predictive models, design experiment frameworks, and build analytical pipelines. You must be highly proficient in Python (Pandas, NumPy, Scikit-Learn) and writing optimized SQL queries.",
+    "salary_range": "₹15,00,000 - ₹22,00,000 / year",
+    "share_link": "https://careers.insightiq.com/jobs/5"
+  },
+  {
+    "id": "6",
+    "title": "DevOps Engineer",
+    "company_name": "CloudOps Solutions",
+    "location": "Noida, India",
+    "experience_level": "Mid",
+    "skills": ["AWS", "Docker", "Kubernetes", "Linux", "CI/CD", "Terraform"],
+    "description": "We are seeking a DevOps Engineer to automate and scale our cloud infrastructure. You will manage AWS cloud services, build and maintain CI/CD pipelines, orchestrate containers using Kubernetes, and write Infrastructure as Code (IaC) using Terraform. Strong Linux troubleshooting skills are a must.",
+    "salary_range": "₹16,00,000 - ₹24,00,000 / year",
+    "share_link": "https://careers.cloudops.io/jobs/6"
+  },
+  {
+    "id": "7",
+    "title": "Mobile App Developer (Flutter)",
+    "company_name": "SwiftApps Mobile",
+    "location": "Chennai, India",
+    "experience_level": "Mid",
+    "skills": ["Flutter", "Dart", "Firebase", "REST APIs", "Git", "State Management"],
+    "description": "SwiftApps is looking for a Flutter Developer to create cross-platform Android and iOS applications. You will translate UI mockups into high-fidelity code, manage state efficiently (using Bloc, Provider, or Riverpod), integrate REST APIs, and handle Firebase backend configurations.",
+    "salary_range": "₹10,00,000 - ₹15,00,000 / year",
+    "share_link": "https://careers.swiftapps.com/jobs/7"
+  },
+  {
+    "id": "8",
+    "title": "Software Engineering Intern",
+    "company_name": "SaaSForge",
+    "location": "Remote (India)",
+    "experience_level": "Internship",
+    "skills": ["Python", "JavaScript", "HTML", "CSS", "SQL", "Git"],
+    "description": "SaaSForge invites applications for a 6-month Software Engineering Internship. You will work alongside senior engineers building real SaaS features, fixing bugs, and writing unit tests. This is a hands-on learning role. Basic knowledge of Python, JavaScript, and Git is required.",
+    "salary_range": "₹25,000 - ₹35,000 / month (Stipend)",
+    "share_link": "https://careers.saasforge.com/jobs/8"
+  },
+  {
+    "id": "9",
+    "title": "QA Automation Engineer",
+    "company_name": "BugBuster Inc",
+    "location": "Gurgaon, India",
+    "experience_level": "Junior",
+    "skills": ["Selenium", "Python", "Java", "QA Testing", "Git", "API Testing"],
+    "description": "BugBuster is seeking a QA Automation Engineer to write automated regression tests. You will design, build, and maintain test frameworks using Selenium and Python/Java, run API testing tools, and log bugs in Jira. You will collaborate closely with developers to improve product quality.",
+    "salary_range": "₹7,00,000 - ₹10,00,000 / year",
+    "share_link": "https://careers.bugbuster.com/jobs/9"
+  },
+  {
+    "id": "10",
+    "title": "Machine Learning Engineer",
+    "company_name": "NeuroCore AI",
+    "location": "Bangalore, India",
+    "experience_level": "Senior",
+    "skills": ["Python", "PyTorch", "TensorFlow", "Computer Vision", "NLP", "AWS"],
+    "description": "NeuroCore AI is looking for an experienced ML Engineer to develop, train, and deploy computer vision and NLP models. You will take research prototypes and scale them into production services on AWS. Strong expertise in PyTorch or TensorFlow, along with experience scaling models, is required.",
+    "salary_range": "₹25,00,000 - ₹38,00,000 / year",
+    "share_link": "https://careers.neurocore.ai/jobs/10"
+  },
+  {
+    "id": "11",
+    "title": "Product Manager",
+    "company_name": "Streamline Tech",
+    "location": "Mumbai, India",
+    "experience_level": "Mid",
+    "skills": ["Product Management", "Agile", "Jira", "SQL", "UI/UX", "Data Analytics"],
+    "description": "We are seeking a Product Manager to own the lifecycle of our B2B SaaS dashboard. You will gather customer requirements, define product roadmaps, write PRDs, and work closely with UX designers and engineers in an Agile environment. Strong analytical skills and UI/UX design appreciation are essential.",
+    "salary_range": "₹18,00,000 - ₹26,00,000 / year",
+    "share_link": "https://careers.streamline.com/jobs/11"
+  },
+  {
+    "id": "12",
+    "title": "Java Backend Developer",
+    "company_name": "Apex Finance",
+    "location": "Mumbai, India",
+    "experience_level": "Senior",
+    "skills": ["Java", "Spring Boot", "Hibernate", "Microservices", "PostgreSQL", "Kafka"],
+    "description": "Apex Finance is looking for a Senior Java Developer to work on our core transactional banking platform. You will develop highly secure microservices using Spring Boot, handle database transactions with Hibernate and PostgreSQL, and coordinate event-driven systems using Apache Kafka.",
+    "salary_range": "₹24,00,000 - ₹32,00,000 / year",
+    "share_link": "https://careers.apexfinance.com/jobs/12"
+  },
+  {
+    "id": "13",
+    "title": "Data Analyst Intern",
+    "company_name": "MetricMetrics",
+    "location": "Pune, India",
+    "experience_level": "Internship",
+    "skills": ["Excel", "SQL", "Python", "PowerBI", "Data Analytics", "Tableau"],
+    "description": "Are you a data-loving student or fresh graduate? MetricMetrics is offering a Data Analyst Internship. You will clean datasets, query relational databases, and build dashboard visualizations using PowerBI and Tableau. Basic python knowledge and SQL proficiency are expected.",
+    "salary_range": "₹15,000 - ₹20,000 / month (Stipend)",
+    "share_link": "https://careers.metricmetrics.com/jobs/13"
+  },
+  {
+    "id": "14",
+    "title": "Cybersecurity Engineer",
+    "company_name": "SafeNet Systems",
+    "location": "Delhi, India",
+    "experience_level": "Mid",
+    "skills": ["Network Security", "Linux", "Firewalls", "Penetration Testing", "Python", "SIEM"],
+    "description": "Join our security operations center. As a Cybersecurity Engineer, you will monitor network systems for threats, conduct vulnerability scans and penetration testing, configure firewalls, and build Python scripts to automate threat response protocols. CEH or CISSP certification is a plus.",
+    "salary_range": "₹13,00,000 - ₹19,00,000 / year",
+    "share_link": "https://careers.safenet.com/jobs/14"
+  },
+  {
+    "id": "15",
+    "title": "Cloud Architect",
+    "company_name": "Nebula Cloud Services",
+    "location": "Bangalore, India",
+    "experience_level": "Senior",
+    "skills": ["AWS", "Azure", "Cloud Architecture", "Terraform", "Kubernetes", "Linux"],
+    "description": "Nebula Cloud is hiring a Senior Cloud Architect to design hybrid cloud solutions for enterprise clients. You will create secure, fault-tolerant network topologies on AWS/Azure, write infrastructure code, and lead migration projects. Proven cloud certifications are highly valued.",
+    "salary_range": "₹30,00,000 - ₹45,00,000 / year",
+    "share_link": "https://careers.nebula.com/jobs/15"
+  }
+]
